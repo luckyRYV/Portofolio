@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-biru-dark: #011e2d;
+  --color-biru-muda: #38bdf8;
+}
